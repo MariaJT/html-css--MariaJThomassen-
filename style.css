@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    
+}
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+nav,
+#menu-checkbox {
+    display: none;
+}
+
+#menu-checkbox:checked ~ nav {
+    display: block;
+}
+
+nav a {
+    display: inline-block;
+    color: #fff;
+    padding: 20px 20px;
+    height: 100%;
+    text-decoration: whitesmoke;
+}
+nav {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    background-color: rgba(4,41,64,1);
+    width: 100%;
+    height: 100px;
+    text-decoration-color: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+
+}
+  
+header .logo{
+    display: table;
+    height: 100%;
+    float: left;
+
+   
+}
+
+header .logo div{
+    height: 100%;
+    display: table-cell;
+    top: 20px;
+    position: relative;
+    
+}
+
+header .logo img{
+    height: 130px;
+    object-fit: fill;
+}
+
+
+@media (min-width: 600px) {
+nav {
+    display: block;
+    position: static;
+}
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  min-height: calc(100vh - 70px);
+}
+
+.footer {
+  height: 50px;
+  
+}
+
+#myVideo {
+  position: relative;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+
+}
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.overlay-text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(4,41,64,1);
+    text-align: center;
+    z-index: 1;
+}
